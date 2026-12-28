@@ -1,13 +1,14 @@
 [
   {
-    "title": "REASONS: A benchmark for Retrieval and Automated citationS Of scieNtific Sentences using Public and Proprietary LLMs",
+    "title": "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations",
     "authors": "Tilwani et al.",
-    "venue": "Under review (KDD 2026)",
-    "year": 2024,
-    "status": "under review",
+    "venue": "IEEE DSAA 2026",
+    "year": 2026,
+    "status": "published",
     "url": "https://arxiv.org/abs/2405.02228v1",
     "featured": true,
     "tags": [
+      "REASONS",
       "LLM evaluation",
       "citation grounding"
     ]
@@ -15,9 +16,9 @@
   {
     "title": "Evaluating Large Language Models as Substitutes for Human Affective Ratings in Naturalistic Paradigms",
     "authors": "Yang, X., Tilwani, D., O'Reilly, C., Shinkareva, S.",
-    "venue": "Under review in IEEE Transactions on Affective Computing",
-    "year": 2024,
-    "status": "under review",
+    "venue": "IEEE Transactions on Affective Computing, 17(3), 2868–2879",
+    "year": 2026,
+    "status": "published",
     "url": "",
     "featured": false,
     "tags": [

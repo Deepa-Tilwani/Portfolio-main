@@ -2,12 +2,72 @@
   "name": "Deepa Tilwani",
   "tagline": "PhD candidate researching computational neuroscience, statistical modeling, Bayesian methods, AI, and interdisciplinary applications.",
   "description": "Deepa Tilwani research website.",
-  "resume_pdf": "https://github.com/Deepa-Tilwani/CV/raw/main/Resume_Deepa.pdf",
+  "resume_pdf": "assets/Deepa_Tilwani_CV.pdf",
   "scholar_profile_url": "https://scholar.google.com/citations?user=jpS1zA4AAAAJ&hl=en",
   "linkedin_url": "https://www.linkedin.com/in/deepa-tilwani-b758551a0/",
   "github_url": "https://github.com/Deepa-Tilwani",
   "email": "dtilwani@mailbox.sc.edu",
   "phone": "+1 (803) 477-4526",
   "location": "Columbia, SC",
-  "profile_image": "images/profile.png"
+  "profile_image": "images/profile.png",
+  "experience": [
+    {
+      "period": "2022–Present",
+      "title": "Graduate Research Assistant",
+      "org": "Artificial Intelligence Institute, University of South Carolina",
+      "bullets": [
+        "Developed an ECG-to-HRV pipeline for infant familial autism-likelihood classification, including artifact and missing-beat handling, feature extraction, and nested cross-validation.",
+        "Modeled continuous arousal in EEG from 180 adults using hierarchical models to examine age- and sex-related variation during naturalistic listening.",
+        "Evaluated LLM-generated affective ratings against human judgments and their use in modeling affect-related fMRI responses.",
+        "Characterized segment-level valence and arousal across the adult lifespan for a naturalistic narrative-comprehension dataset.",
+        "Integrated clinical practice guidelines with cross-attention modeling for explainable depression-related predictions.",
+        "Benchmarked machine-learning models for MRI lesion-symptom mapping to predict language outcomes in stroke survivors.",
+        "Compared transformers, LSTMs, and CNN-BiLSTMs for Jansen–Rit parameter inference, testing noise robustness and parameter sensitivity.",
+        "Developed REASONS, a 12,723-instance benchmark across 12 scientific subjects, to evaluate LLM source attribution, hallucination, and abstention.",
+        "Evaluated LLM semantic agreement, continuation overlap, and paraphrase fidelity on mental-health and human-value prompts."
+      ]
+    },
+    {
+      "period": "June 2025–August 2025",
+      "title": "AI Research and Development Intern",
+      "org": "Neural Nest, LLC (Remote)",
+      "bullets": [
+        "Developed knowledge-driven multi-agent simulations and interpretable AI workflows for ARTHEMIS, a virtual arbitration and mediation platform.",
+        "Co-inventor on U.S. provisional patent application 63/966,350, filed January 23, 2026."
+      ]
+    },
+    {
+      "period": "2021–2022",
+      "title": "Visiting Research Scholar",
+      "org": "Artificial Intelligence Institute, University of South Carolina",
+      "bullets": [
+        "Worked with a multidisciplinary neuroscience team on EEG and MRI analysis.",
+        "Contributed AI expertise to bridge computational methods and neurocognitive studies."
+      ]
+    },
+    {
+      "period": "2020–2021",
+      "title": "Remote Research Intern",
+      "org": "Artificial Intelligence Institute, University of South Carolina",
+      "bullets": [
+        "Collaborated on experiments connecting ECG signals with machine learning and deep learning methods.",
+        "Assisted in designing studies for very early autism likelihood prediction."
+      ]
+    }
+  ],
+  "teaching": [
+    "Co-organizer and presenter, AAAI 2025 tutorial: Neurosymbolic AI for EGI: Explainable, Grounded, and Instructable Generations; presented retrieval-augmented generation (RAG).",
+    "Teaching Assistant, SCINBRE Machine Learning in Python Workshop, University of South Carolina (2024).",
+    "Instructor, Introduction to Machine Learning, AIISC High School Summer Camp (2024).",
+    "Instructor, Introduction to Python, AIISC High School Summer Camp (2023).",
+    "Teaching Assistant (2019–2021), The LNM Institute of Information Technology: Computer Networks, Data Structures, DBMS, and Advanced Programming Labs."
+  ],
+  "service": [
+    "Reviewer: NeurIPS, AAAI, EMNLP, KDD, WWW; IEEE Internet Computing; Neurosymbolic Artificial Intelligence; ACM Transactions on Computing for Healthcare; ACM Computing Surveys; Scientific Reports; Data Mining and Knowledge Discovery; Frontiers in Neuroimaging.",
+    "Program Committee: AAAI 2027; SymGenAI4Sci at SEMANTiCS 2025; AI4S; KG-STAR at CIKM 2024; Knowledge-infused Learning at KDD 2023–2024.",
+    "Web and Publicity Chair, KG-STAR Workshop, CIKM 2024.",
+    "Session Moderator and Publicity Chair, Knowledge-infused Learning Workshop, KDD 2023.",
+    "Coordinator, AIISC High School Summer Camp and institute retreat (2023).",
+    "Student Member, AAAI (2022–Present)."
+  ]
 }

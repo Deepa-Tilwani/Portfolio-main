@@ -20,10 +20,10 @@
     "tags": []
   },
   {
-    "title": "Reasons: A benchmark for retrieval and automated citations of scientific sentences using public and proprietary llms",
+    "title": "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations",
     "authors": "D Tilwani, Y Saxena, A Mohammadi, E Raff, A Sheth, S Parthasarathy, ...",
-    "venue": "13th IEEE International Conference on Data Science and Advanced Analytics … , 2024",
-    "year": 2024,
+    "venue": "IEEE DSAA 2026",
+    "year": 2026,
     "status": "published",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:roLk4NBRz8UC",
     "featured": false,
@@ -110,9 +110,19 @@
     "tags": []
   },
   {
+    "title": "On Measuring Alignment and Pluralism in Large Language Models",
+    "authors": "UG Kothuri, H Tilwani, D Tilwani, M Gaur",
+    "venue": "IEEE Big Data - Trustmore Workshop 2026 🥈 Best Paper Runner-Up , 2026",
+    "year": 2026,
+    "status": "published",
+    "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:aqlVkmm33-oC",
+    "featured": false,
+    "tags": []
+  },
+  {
     "title": "Hierarchical Modeling of Continuous Arousal in EEG Reveals Age and Sex Modulation in Naturalistic Listening",
     "authors": "D Tilwani, X Yang, SV Shinkareva, C O’Reilly",
-    "venue": "14th International Conference on Affective Computing and Intelligent Interaction , 2026",
+    "venue": "14th IEEE ACII-🥈 Best Paper Candidate , 2026",
     "year": 2026,
     "status": "published",
     "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:MXK_kJrjxJIC",

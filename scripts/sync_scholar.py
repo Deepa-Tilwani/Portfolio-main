@@ -106,11 +106,7 @@ def fetch_soup(session: requests.Session, url: str) -> BeautifulSoup:
 
 
 def parse_metrics(soup: BeautifulSoup) -> dict:
-    metrics = {
-        "citations": 0,
-        "h_index": 0,
-        "i10_index": 0,
-    }
+    metrics = {}
     for row in soup.select("#gsc_rsb_st tr"):
         header = normalize_text(row.select_one("td.gsc_rsb_sc1") and row.select_one("td.gsc_rsb_sc1").get_text(" ")).lower()
         values = row.select("td.gsc_rsb_std")
@@ -123,6 +119,8 @@ def parse_metrics(soup: BeautifulSoup) -> dict:
             metrics["h_index"] = all_value
         elif header == "i10-index":
             metrics["i10_index"] = all_value
+    if set(metrics) != {"citations", "h_index", "i10_index"}:
+        raise RuntimeError("Scholar returned incomplete citation metrics; keeping existing data.")
     return metrics
 
 
@@ -221,7 +219,7 @@ def rebuild_site_data():
             'name': config.get('name', 'Deepa Tilwani'),
             'tagline': config.get('tagline', ''),
             'description': config.get('description', ''),
-            'resume_pdf': config.get('resume_pdf', 'assets/Deepa_Tilwani_Resume.pdf'),
+            'resume_pdf': config.get('resume_pdf', 'assets/Deepa_Tilwani_CV.pdf'),
             'scholar_profile_url': config.get('scholar_profile_url', ''),
             'linkedin_url': config.get('linkedin_url', ''),
             'github_url': config.get('github_url', existing_config.get('github_url', '')),
@@ -250,14 +248,14 @@ def main() -> int:
     profile_url = read_profile_url()
     if not profile_url:
         print("No Scholar profile URL configured. Set SCHOLAR_PROFILE_URL or assets/site-config.json.")
-        return 0
+        return 1
 
     try:
         publications, metrics = parse_profile(profile_url)
     except Exception as exc:
-        print(f"Scholar sync skipped: {exc}", file=sys.stderr)
+        print(f"Scholar sync failed: {exc}", file=sys.stderr)
         print("Keeping existing Scholar data and site-data.js unchanged.")
-        return 0
+        return 1
 
     OUTPUT_PATH.write_text(json.dumps(publications, indent=2, ensure_ascii=False), encoding="utf-8")
     METRICS_PATH.write_text(json.dumps(metrics, indent=2, ensure_ascii=False), encoding="utf-8")

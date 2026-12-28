@@ -184,6 +184,12 @@
     }
 
     try {
+      DATA.scholar_metrics = await loadJson('assets/scholar-metrics.json');
+    } catch (error) {
+      console.warn('Falling back to bundled Scholar metrics.', error);
+    }
+
+    try {
       DATA.news = await loadJson('assets/news.json');
     } catch (error) {
       console.warn('Falling back to bundled news data.', error);
@@ -441,7 +447,7 @@
           <ul class="content-list" aria-label="Blog posts">
             ${items.map(item => `
               <li class="content-list-item">
-                <div class="news-meta">${esc(item.source || 'Blog')} · ${esc(formatDisplayDate(item.date))}</div>
+                <div class="news-meta">${esc(item.source || 'Blog')}${item.date ? ` · ${esc(formatDisplayDate(item.date))}` : ''}</div>
                 <h3 class="content-list-title">${esc(item.title || '')}</h3>
                 <p class="content-list-summary text-secondary">${esc(item.summary || '')}</p>
                 <a class="content-list-link" href="${esc(item.url || '#')}" target="_blank" rel="noopener" aria-label="${esc(item.cta_label || 'Open post')}: ${esc(item.title || '')}">${esc(item.cta_label || 'Open post')}</a>
@@ -526,6 +532,11 @@
 
     const mentoring = qs('#cv-mentoring');
     if (mentoring) mentoring.innerHTML = listItems((DATA.mentoring || []).map(esc));
+
+    const awards = qs('#cv-awards');
+    if (awards) awards.innerHTML = listItems((DATA.awards || []).map(item =>
+      `<strong>${esc(item.year)}: ${esc(item.title)}</strong>${item.detail ? ` — ${esc(item.detail)}` : ''}`
+    ));
   }
 
   function renderExperience() {
@@ -581,7 +592,7 @@
     const config = cfg();
     qsa('[data-site-name]').forEach(el => el.textContent = config.name || 'Research Portfolio');
     qsa('[data-site-tagline]').forEach(el => el.textContent = config.tagline || 'Research portfolio');
-    const resume = config.resume_pdf || 'assets/Deepa_Tilwani_Resume.pdf';
+    const resume = config.resume_pdf || 'assets/Deepa_Tilwani_CV.pdf';
     qsa('[data-resume-link]').forEach(el => el.setAttribute('href', resume));
     qsa('[data-scholar-link]').forEach(el => el.setAttribute('href', config.scholar_profile_url || '#'));
     qsa('[data-linkedin-link]').forEach(el => el.setAttribute('href', config.linkedin_url || '#'));

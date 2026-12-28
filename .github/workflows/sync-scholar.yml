@@ -8,9 +8,14 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: scholar-sync
+  cancel-in-progress: false
+
 jobs:
   sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -23,7 +28,7 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Sync publications from Scholar
+      - name: Sync publications and citation metrics from Scholar
         env:
           SCHOLAR_PROFILE_URL: ${{ secrets.SCHOLAR_PROFILE_URL }}
         run: python scripts/sync_scholar.py
@@ -36,6 +41,20 @@ jobs:
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "Update Scholar publications"
+            git commit -m "Update Scholar publications and citation metrics"
             git push
           fi
+
+      - name: Report synced citation metrics
+        run: |
+          python - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+
+          metrics = json.loads(Path('assets/scholar-metrics.json').read_text())
+          with open(os.environ['GITHUB_STEP_SUMMARY'], 'a') as summary:
+              summary.write('### Google Scholar sync completed\n\n')
+              for key, label in [('citations', 'Citations'), ('h_index', 'h-index'), ('i10_index', 'i10-index')]:
+                  summary.write(f'- {label}: {metrics[key]}\n')
+          PY

@@ -3,7 +3,7 @@ window.PORTFOLIO_DATA = {
     "name": "Deepa Tilwani",
     "tagline": "PhD candidate researching computational neuroscience, statistical modeling, Bayesian methods, AI, and interdisciplinary applications.",
     "description": "Deepa Tilwani research website.",
-    "resume_pdf": "https://github.com/Deepa-Tilwani/CV/raw/main/Resume_Deepa.pdf",
+    "resume_pdf": "assets/Deepa_Tilwani_CV.pdf",
     "scholar_profile_url": "https://scholar.google.com/citations?user=jpS1zA4AAAAJ&hl=en",
     "linkedin_url": "https://www.linkedin.com/in/deepa-tilwani-b758551a0/",
     "github_url": "https://github.com/Deepa-Tilwani",
@@ -32,9 +32,15 @@ window.PORTFOLIO_DATA = {
       "title": "Graduate Research Assistant",
       "org": "Artificial Intelligence Institute, University of South Carolina",
       "bullets": [
-        "Lead research projects focused on AI, machine learning, large language models, attribution, and search.",
-        "Developed the REASONS benchmark for retrieval and automated citation evaluation.",
-        "Collaborated with multidisciplinary teams on computational neuroscience, neuroimaging, and healthcare AI."
+        "Developed an ECG-to-HRV pipeline for infant familial autism-likelihood classification, including artifact and missing-beat handling, feature extraction, and nested cross-validation.",
+        "Modeled continuous arousal in EEG from 180 adults using hierarchical models to examine age- and sex-related variation during naturalistic listening.",
+        "Evaluated LLM-generated affective ratings against human judgments and their use in modeling affect-related fMRI responses.",
+        "Characterized segment-level valence and arousal across the adult lifespan for a naturalistic narrative-comprehension dataset.",
+        "Integrated clinical practice guidelines with cross-attention modeling for explainable depression-related predictions.",
+        "Benchmarked machine-learning models for MRI lesion-symptom mapping to predict language outcomes in stroke survivors.",
+        "Compared transformers, LSTMs, and CNN-BiLSTMs for Jansen–Rit parameter inference, testing noise robustness and parameter sensitivity.",
+        "Developed REASONS, a 12,723-instance benchmark across 12 scientific subjects, to evaluate LLM source attribution, hallucination, and abstention.",
+        "Evaluated LLM semantic agreement, continuation overlap, and paraphrase fidelity on mental-health and human-value prompts."
       ]
     },
     {
@@ -42,9 +48,8 @@ window.PORTFOLIO_DATA = {
       "title": "AI Research and Development Intern",
       "org": "Neural Nest, LLC (Remote)",
       "bullets": [
-        "Contributed to ARTHEMIS, an AI-driven virtual courtroom platform for arbitration and mediation.",
-        "Developed multi-agent and LLM-based simulation models to improve tribunal dynamics and decision support.",
-        "Supported secure digital courtroom workflows that reduced resolution time significantly."
+        "Developed knowledge-driven multi-agent simulations and interpretable AI workflows for ARTHEMIS, a virtual arbitration and mediation platform.",
+        "Co-inventor on U.S. provisional patent application 63/966,350, filed January 23, 2026."
       ]
     },
     {
@@ -67,15 +72,18 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "teaching": [
+    "Co-organizer and presenter, AAAI 2025 tutorial: Neurosymbolic AI for EGI: Explainable, Grounded, and Instructable Generations; presented retrieval-augmented generation (RAG).",
     "Teaching Assistant, SCINBRE Machine Learning in Python Workshop, University of South Carolina (2024).",
     "Instructor, Introduction to Machine Learning, AIISC High School Summer Camp (2024).",
     "Instructor, Introduction to Python, AIISC High School Summer Camp (2023).",
     "Teaching Assistant (2019–2021), The LNM Institute of Information Technology: Computer Networks, Data Structures, DBMS, and Advanced Programming Labs."
   ],
   "service": [
+    "Reviewer: NeurIPS, AAAI, EMNLP, KDD, WWW; IEEE Internet Computing; Neurosymbolic Artificial Intelligence; ACM Transactions on Computing for Healthcare; ACM Computing Surveys; Scientific Reports; Data Mining and Knowledge Discovery; Frontiers in Neuroimaging.",
+    "Program Committee: AAAI 2027; SymGenAI4Sci at SEMANTiCS 2025; AI4S; KG-STAR at CIKM 2024; Knowledge-infused Learning at KDD 2023–2024.",
     "Web and Publicity Chair, KG-STAR Workshop, CIKM 2024.",
-    "Coordinator, AIISC Retreat, 2023.",
-    "Session Moderator and Publicity Chair, ACM KDD Workshop on Knowledge-infused Learning, 2023.",
+    "Session Moderator and Publicity Chair, Knowledge-infused Learning Workshop, KDD 2023.",
+    "Coordinator, AIISC High School Summer Camp and institute retreat (2023).",
     "Student Member, AAAI (2022–Present)."
   ],
   "mentoring": [
@@ -99,11 +107,11 @@ window.PORTFOLIO_DATA = {
   ],
   "talks": [
     {
-      "title": "Hierarchical modeling of continuous affect in EEG reveals age and sex modulation during naturalistic narrative listening",
+      "title": "Hierarchical Modeling of Continuous Arousal in EEG Reveals Age and Sex Modulation in Naturalistic Listening",
       "event": "ACII 2026",
       "youtube": "",
       "slides": "https://docs.google.com/presentation/d/1-3_A7OiEgZ9BIb6np1c7ki3n8ZB20mbK/edit?usp=sharing&ouid=100738087878736325085&rtpof=true&sd=true",
-      "summary": "Presented at ACII 2026. Nominated for the Best Paper Award, among the top three in the student category."
+      "summary": "Presented at ACII 2026. Best Paper Honorable Mention."
     },
     {
       "title": "Book Review: Cognitive Neuroscience by Richard Passingham",
@@ -131,6 +139,22 @@ window.PORTFOLIO_DATA = {
   ],
   "blogs": [
     {
+      "title": "Ten Years Ago, I Had Dreams. Today, I Have a Story.",
+      "date": "",
+      "url": "https://medium.com/@tilwanideepa2/ten-years-ago-i-had-dreams-today-i-have-a-story-e2f6b438ef13?sharedUserId=tilwanideepa2",
+      "summary": "",
+      "source": "Medium",
+      "cta_label": "Read Article"
+    },
+    {
+      "title": "Bringing Transparency to AI-Powered Mental Health Diagnostics with Explainable Models",
+      "date": "",
+      "url": "https://medium.com/@tilwanideepa2/bringing-transparency-to-ai-powered-mental-health-diagnostics-with-explainable-models-2732c3e501e3",
+      "summary": "Exploring explainable models for transparency in AI-powered mental health diagnostics.",
+      "source": "Medium",
+      "cta_label": "Read Article"
+    },
+    {
       "title": "Incredible experience at AAAI2025!",
       "date": "2025-03-20",
       "url": "https://www.linkedin.com/posts/deepa-tilwani-b758551a0_aaai2025-ai-machinelearning-activity-7308882723559858176-M3SH/",
@@ -142,8 +166,18 @@ window.PORTFOLIO_DATA = {
   "awards": [
     {
       "year": 2026,
-      "title": "Best Paper Award Nomination — Top 3, Student Category",
-      "detail": "ACII 2026 — Hierarchical modeling of continuous affect in EEG reveals age and sex modulation during naturalistic narrative listening."
+      "title": "Best Paper Runner-Up",
+      "detail": "TRUSTMORE Workshop at IEEE Big Data — On Measuring Alignment and Pluralism in Large Language Models."
+    },
+    {
+      "year": 2026,
+      "title": "Student Registration Award",
+      "detail": "IEEE Big Data"
+    },
+    {
+      "year": 2026,
+      "title": "Best Paper Honorable Mention",
+      "detail": "ACII — Hierarchical Modeling of Continuous Arousal in EEG Reveals Age and Sex Modulation in Naturalistic Listening."
     },
     {
       "year": 2025,
@@ -173,7 +207,7 @@ window.PORTFOLIO_DATA = {
     {
       "year": 2021,
       "title": "Nirmala and Jashwantlal Clerk Memorial Scholarship",
-      "detail": "AIISC"
+      "detail": "$15,000 scholarship for AIISC visiting research."
     },
     {
       "year": 2020,
@@ -202,8 +236,8 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "scholar_metrics": {
-    "citations": 164,
-    "h_index": 6,
+    "citations": 178,
+    "h_index": 7,
     "i10_index": 6
   },
   "publications": [
@@ -214,6 +248,16 @@ window.PORTFOLIO_DATA = {
       "year": 2026,
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:3fE2CSJIrl8C",
+      "featured": false,
+      "tags": []
+    },
+    {
+      "title": "Abstention vs. Hallucination: Benchmarking LLM Source Attribution for Scientific Citations",
+      "authors": "D Tilwani, Y Saxena, A Mohammadi, E Raff, A Sheth, S Parthasarathy, ...",
+      "venue": "IEEE DSAA 2026",
+      "year": 2026,
+      "status": "published",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:roLk4NBRz8UC",
       "featured": false,
       "tags": []
     },
@@ -230,7 +274,7 @@ window.PORTFOLIO_DATA = {
     {
       "title": "Hierarchical Modeling of Continuous Arousal in EEG Reveals Age and Sex Modulation in Naturalistic Listening",
       "authors": "D Tilwani, X Yang, SV Shinkareva, C O’Reilly",
-      "venue": "14th International Conference on Affective Computing and Intelligent Interaction , 2026",
+      "venue": "14th IEEE ACII-🥈 Best Paper Candidate , 2026",
       "year": 2026,
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:MXK_kJrjxJIC",
@@ -258,6 +302,16 @@ window.PORTFOLIO_DATA = {
       "year": 2026,
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:UebtZRa9Y70C",
+      "featured": false,
+      "tags": []
+    },
+    {
+      "title": "On Measuring Alignment and Pluralism in Large Language Models",
+      "authors": "UG Kothuri, H Tilwani, D Tilwani, M Gaur",
+      "venue": "IEEE Big Data - Trustmore Workshop 2026 🥈 Best Paper Runner-Up , 2026",
+      "year": 2026,
+      "status": "published",
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:aqlVkmm33-oC",
       "featured": false,
       "tags": []
     },
@@ -321,16 +375,6 @@ window.PORTFOLIO_DATA = {
       "year": 2024,
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:Tyk-4Ss8FVUC",
-      "featured": false,
-      "tags": []
-    },
-    {
-      "title": "Reasons: A benchmark for retrieval and automated citations of scientific sentences using public and proprietary llms",
-      "authors": "D Tilwani, Y Saxena, A Mohammadi, E Raff, A Sheth, S Parthasarathy, ...",
-      "venue": "13th IEEE International Conference on Data Science and Advanced Analytics … , 2024",
-      "year": 2024,
-      "status": "published",
-      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:roLk4NBRz8UC",
       "featured": false,
       "tags": []
     },
