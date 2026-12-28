@@ -34,7 +34,7 @@ window.PORTFOLIO_DATA = {
       "bullets": [
         "Developed an ECG-to-HRV pipeline for infant familial autism-likelihood classification, including artifact and missing-beat handling, feature extraction, and nested cross-validation.",
         "Modeled continuous arousal in EEG from 180 adults using hierarchical models to examine age- and sex-related variation during naturalistic listening.",
-        "Evaluated LLM-generated affective ratings against human judgments and their use in modeling affect-related fMRI responses.",
+        "Compared LLM-generated affective ratings with human judgments and assessed the use of these ratings in modeling affect-related fMRI responses.",
         "Characterized segment-level valence and arousal across the adult lifespan for a naturalistic narrative-comprehension dataset.",
         "Integrated clinical practice guidelines with cross-attention modeling for explainable depression-related predictions.",
         "Benchmarked machine-learning models for MRI lesion-symptom mapping to predict language outcomes in stroke survivors.",
