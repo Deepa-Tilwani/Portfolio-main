@@ -69,5 +69,23 @@
     "Session Moderator and Publicity Chair, Knowledge-infused Learning Workshop, KDD 2023.",
     "Coordinator, AIISC High School Summer Camp and institute retreat (2023).",
     "Student Member, AAAI (2022–Present)."
+  ],
+  "research_areas": [
+    {
+      "title": "Computational Neuroscience",
+      "desc": "Generative and model-driven analysis of brain activity for inversion, effective connectivity, statistical analysis, and neurobiological interpretation."
+    },
+    {
+      "title": "Statistical and Bayesian Modeling",
+      "desc": "Statistical analysis, Bayesian methods, uncertainty-aware modeling, and interpretable computational methods for neuroscience and healthcare data."
+    },
+    {
+      "title": "Trustworthy AI and Collaborations",
+      "desc": "Interdisciplinary work across healthcare AI, neurosymbolic AI, legal AI, citation grounding, explainability, and reliable language-system evaluation."
+    },
+    {
+      "title": "Mental Health AI",
+      "desc": "Explainable models for depression, multimodal depression-risk prediction, and personalized digital mental health interventions."
+    }
   ]
 }

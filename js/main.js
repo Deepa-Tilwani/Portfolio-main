@@ -64,6 +64,13 @@
       pub?.authors || ''
     ].join(' ').toLowerCase();
 
+    if (haystack.includes('hierarchical modeling of continuous arousal')) {
+      return ['brain activity', 'EEG', 'affective computing'];
+    }
+    if (haystack.includes('on measuring alignment and pluralism')) {
+      return ['healthcare', 'mental health', 'LLM evaluation'];
+    }
+
     if (haystack.includes('jansen-rit') || haystack.includes('brain activity')) {
       return ['brain activity', 'EEG', 'Inference', 'DCM'];
     }

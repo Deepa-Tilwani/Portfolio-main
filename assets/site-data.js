@@ -103,6 +103,10 @@ window.PORTFOLIO_DATA = {
     {
       "title": "Trustworthy AI and Collaborations",
       "desc": "Interdisciplinary work across healthcare AI, neurosymbolic AI, legal AI, citation grounding, explainability, and reliable language-system evaluation."
+    },
+    {
+      "title": "Mental Health AI",
+      "desc": "Explainable models for depression, multimodal depression-risk prediction, and personalized digital mental health interventions."
     }
   ],
   "talks": [
@@ -279,7 +283,11 @@ window.PORTFOLIO_DATA = {
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:MXK_kJrjxJIC",
       "featured": false,
-      "tags": []
+      "tags": [
+        "brain activity",
+        "EEG",
+        "affective computing"
+      ]
     },
     {
       "title": "Neurosymbolic AI for Legal AI-TRISM: Trustworthy, Reliable, Interpretable, Safe Models",
@@ -313,7 +321,11 @@ window.PORTFOLIO_DATA = {
       "status": "published",
       "url": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=jpS1zA4AAAAJ&pagesize=100&citation_for_view=jpS1zA4AAAAJ:aqlVkmm33-oC",
       "featured": false,
-      "tags": []
+      "tags": [
+        "healthcare",
+        "mental health",
+        "LLM evaluation"
+      ]
     },
     {
       "title": "Benchmarking machine learning models in lesion-symptom mapping for predicting language outcomes in stroke survivors",
