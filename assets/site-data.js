@@ -240,7 +240,7 @@ window.PORTFOLIO_DATA = {
     }
   ],
   "scholar_metrics": {
-    "citations": 178,
+    "citations": 179,
     "h_index": 7,
     "i10_index": 6
   },
