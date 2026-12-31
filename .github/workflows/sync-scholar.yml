@@ -2,8 +2,8 @@ name: Sync Scholar Publications
 
 on:
   workflow_dispatch:
-  schedule:
-    - cron: "0 6 * * *"
+  # Daily citation updates run locally through Codex because Scholar
+  # rate-limits GitHub-hosted runners. Keep manual dispatch for diagnostics.
 
 permissions:
   contents: write
